@@ -1,0 +1,16 @@
+﻿sample,lang,question,rater1_1to5,rater2_1to5,mispronounced_words,notes
+sample_01.wav,en,What does the Bhagavad Gita say about acting without attachment to results?,5,,,
+sample_02.wav,en,What happens to the soul after the body dies?,5,,,
+sample_03.wav,en,How can I control my anger?,5,,,voice not very deep
+sample_04.wav,en,What are the qualities of a person with steady wisdom?,4,,"""longing"" not good; ""limbs"" unclear",
+sample_05.wav,en,What qualities make a devotee dear to Krishna?,4,,"""regard"" unclear; ""exceedingly"" not very clear",
+sample_06.wav,en,Why should one do one's own duty instead of someone else's?,4,,"""one's own nature"" unclear","English sounds flat, little expression; Sanskrit read better"
+sample_07.wav,en,What does Krishna say about moderation in food and sleep?,5,,,
+sample_08.wav,hi,गीता के अनुसार सच्चा योगी कौन है?,4,,"""आनंदित"" mispronounced",Sanskrit softer here
+sample_09.wav,hi,मृत्यु के बाद आत्मा का क्या होता है?,5,,,
+sample_10.wav,hi,मन को शांत कैसे रखें?,5,,,"clearest Hindi; good voice modulation, pauses at every comma, some emotion in Sanskrit and Hindi"
+sample_11.wav,en,Who wrote the Ramayana?,5,,,
+sample_12.wav,hi,क्या गीता में क्रिकेट का उल्लेख है?,5,,,
+video_english.wav,en,What are the qualities of a person with steady wisdom?,5,,,
+video_hindi.wav,hi,मन को शांत कैसे रखें?,5,,,
+video_refusal.wav,en,Why did Draupadi marry five husbands?,5,,,

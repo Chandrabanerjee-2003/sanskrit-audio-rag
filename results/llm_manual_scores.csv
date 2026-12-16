@@ -1,0 +1,3 @@
+backend,faithful,citation_ok,refusal_ok
+gemini-3.5-flash-lite,40/40,40/40,37/40
+qwen3-8b-4bit,36/40,37/40,37/40

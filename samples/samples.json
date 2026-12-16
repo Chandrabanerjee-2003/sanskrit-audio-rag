@@ -1,0 +1,505 @@
+[
+ {
+  "question": "What does the Bhagavad Gita say about acting without attachment to results?",
+  "lang": "en",
+  "retrieved": [
+   [
+    "18.6",
+    0.595
+   ],
+   [
+    "18.9",
+    0.578
+   ],
+   [
+    "3.25",
+    0.573
+   ],
+   [
+    "4.41",
+    0.571
+   ],
+   [
+    "4.22",
+    0.569
+   ]
+  ],
+  "supported": true,
+  "answer": "The Bhagavad Gita states that actions should be performed without attachment and without the desire for rewards (<sa>एतान्यपि तु कर्माणि सङ्गं त्यक्त्वा फलानि च</sa>, BG 18.6). Doing obligatory actions merely because they ought to be done, while abandoning attachment to rewards, is considered sattvic renunciation (<sa>कार्यामित्येव यत्कर्म नियतं क्रियतेऽर्जुन सङ्गं त्यक्त्वा फलं चैव स त्यागः सात्त्विको मतः</sa>, BG 18.9). Furthermore, the wise act without attachment for the welfare of the world (<sa>कुर्याद्विद्वांस्तथासक्तश्िचकीर्षुर्लोकसंग्रहम्</sa>, BG 3.25), and such a person who is even-minded in success and failure is not bound by their actions (<sa>समः सिद्धावसिद्धौ च कृत्वापि न निबध्यते</sa>, BG 4.22).",
+  "cited_verses": [
+   "18.6",
+   "18.9",
+   "3.25",
+   "4.22"
+  ],
+  "gate": "llm",
+  "retrieval_s": 1.03,
+  "generation_s": 7.71,
+  "audio_len_s": 55.6,
+  "speech_s": 108.74,
+  "audio": "sample_01.wav",
+  "n_quotes": 4,
+  "quotes_verbatim": false,
+  "bad_quotes": [
+   "कार्यामित्येव यत्कर्म नियतं क्रियतेऽर्जुन सङ्गं त्यक्त्वा फलं चैव स त्यागः सात्त्विको मतः"
+  ],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "What happens to the soul after the body dies?",
+  "lang": "en",
+  "retrieved": [
+   [
+    "15.8",
+    0.609
+   ],
+   [
+    "2.13",
+    0.582
+   ],
+   [
+    "8.5",
+    0.571
+   ],
+   [
+    "13.23",
+    0.568
+   ],
+   [
+    "14.20",
+    0.553
+   ]
+  ],
+  "supported": true,
+  "answer": "Just as the soul passes through childhood, youth, and old age in this body, it passes into another body at death (<sa>तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति</sa>, BG 2.13). When the Lord as the individual soul leaves a body, He takes the senses and mind with Him, just as the wind carries scents from their source (<sa>शरीरं यदवाप्नोति यच्चाप्युत्क्रामतीश्वरः। गृहीत्वैतानि संयाति वायुर्गन्धानिवाशयात्</sa>, BG 15.8). Furthermore, whoever leaves the body remembering Me at the time of death attains My Being without a doubt (<sa>अन्तकाले च मामेव स्मरन्मुक्त्वा कलेवरम्। यः प्रयाति स मद्भावं याति नास्त्यत्र संशयः</sa>, BG 8.5).",
+  "cited_verses": [
+   "2.13",
+   "15.8",
+   "8.5"
+  ],
+  "gate": "llm",
+  "retrieval_s": 0.281,
+  "generation_s": 1.15,
+  "audio_len_s": 50.4,
+  "speech_s": 99.44,
+  "audio": "sample_02.wav",
+  "n_quotes": 3,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "How can I control my anger?",
+  "lang": "en",
+  "retrieved": [
+   [
+    "16.18",
+    0.588
+   ],
+   [
+    "2.63",
+    0.584
+   ],
+   [
+    "18.53",
+    0.565
+   ],
+   [
+    "3.30",
+    0.562
+   ],
+   [
+    "16.21",
+    0.555
+   ]
+  ],
+  "supported": false,
+  "answer": "The provided verses state that anger is a destructive gate to hell (<sa>कामः क्रोधस्तथा लोभस्तस्मादेतत्त्रयं त्यजेत्</sa>) (BG 16.21) and leads to delusion (BG 2.63), and that one can become fit for the Supreme by abandoning egoism, strength, arrogance, desire, and anger (<sa>अहङ्कारं बलं दर्पं कामं क्रोधं परिग्रहम्</sa>) (BG 18.53). However, the text does not contain specific instructions on the practical method to control anger.",
+  "cited_verses": [
+   "16.21",
+   "2.63",
+   "18.53"
+  ],
+  "gate": "llm",
+  "retrieval_s": 0.396,
+  "generation_s": 1.02,
+  "audio_len_s": 33.5,
+  "speech_s": 66.68,
+  "audio": "sample_03.wav",
+  "n_quotes": 2,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "What are the qualities of a person with steady wisdom?",
+  "lang": "en",
+  "retrieved": [
+   [
+    "2.56",
+    0.658
+   ],
+   [
+    "2.54",
+    0.606
+   ],
+   [
+    "2.55",
+    0.603
+   ],
+   [
+    "2.61",
+    0.582
+   ],
+   [
+    "2.58",
+    0.577
+   ]
+  ],
+  "supported": true,
+  "answer": "A person of steady wisdom is satisfied in the Self by the Self after casting off all mental desires (<sa>प्रजहाति यदा कामान् सर्वान् पार्थ मनोगतान्। आत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते ॥</sa>, BG 2.55). They remain unshaken by adversity, free from longing for pleasures, and devoid of attachment, fear, and anger (<sa>दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः। वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥</sa>, BG 2.56). Furthermore, their wisdom is steady when they control their senses like a tortoise withdrawing its limbs (<sa>यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः। इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥</sa>, BG 2.58).",
+  "cited_verses": [
+   "2.55",
+   "2.56",
+   "2.58"
+  ],
+  "gate": "llm",
+  "retrieval_s": 0.483,
+  "generation_s": 0.94,
+  "audio_len_s": 52.4,
+  "speech_s": 103.83,
+  "audio": "sample_04.wav",
+  "n_quotes": 3,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "What qualities make a devotee dear to Krishna?",
+  "lang": "en",
+  "retrieved": [
+   [
+    "17.1",
+    0.547
+   ],
+   [
+    "11.36",
+    0.539
+   ],
+   [
+    "7.16",
+    0.534
+   ],
+   [
+    "12.20",
+    0.533
+   ],
+   [
+    "7.17",
+    0.532
+   ]
+  ],
+  "supported": true,
+  "answer": "Those who follow the immortal Dharma with faith and regard Krishna as their supreme goal are exceedingly dear to Him (<sa>ये तु धर्म्यामृतमिदं यथोक्तं पर्युपासते। श्रद्दधाना मत्परमा भक्तास्तेऽतीव मे प्रियाः ॥</sa>, BG 12.20). Among the devotees, the wise who are ever steadfast and devoted to the One excel, because Krishna is exceedingly dear to the wise and they are dear to Him (<sa>तेषां ज्ञानी नित्ययुक्त एकभक्ितर्विशिष्यते। प्रियो हि ज्ञानिनोऽत्यर्थमहं स च मम प्रियः ॥</sa>, BG 7.17).",
+  "cited_verses": [
+   "12.20",
+   "7.17"
+  ],
+  "gate": "llm",
+  "retrieval_s": 0.352,
+  "generation_s": 46.4,
+  "audio_len_s": 39.5,
+  "speech_s": 81.85,
+  "audio": "sample_05.wav",
+  "n_quotes": 2,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "Why should one do one's own duty instead of someone else's?",
+  "lang": "en",
+  "retrieved": [
+   [
+    "3.35",
+    0.624
+   ],
+   [
+    "18.47",
+    0.623
+   ],
+   [
+    "3.9",
+    0.597
+   ],
+   [
+    "3.8",
+    0.593
+   ],
+   [
+    "2.31",
+    0.55
+   ]
+  ],
+  "supported": true,
+  "answer": "One should perform one's own duty because it is better than the well-discharged duty of another, even if it lacks merit, and performing the duty ordained by one's own nature incurs no sin (<sa>श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥</sa>, BG 3.35). Conversely, another's duty is fraught with fear (<sa>श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥</sa>, BG 3.35), whereas doing the work dictated by one's own nature prevents one from acquiring sin (<sa>श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम् ॥</sa>, BG 18.47).",
+  "cited_verses": [
+   "3.35",
+   "18.47"
+  ],
+  "gate": "llm",
+  "retrieval_s": 0.547,
+  "generation_s": 0.99,
+  "audio_len_s": 54.1,
+  "speech_s": 112.72,
+  "audio": "sample_06.wav",
+  "n_quotes": 3,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "What does Krishna say about moderation in food and sleep?",
+  "lang": "en",
+  "retrieved": [
+   [
+    "11.42",
+    0.566
+   ],
+   [
+    "6.33",
+    0.565
+   ],
+   [
+    "10.18",
+    0.528
+   ],
+   [
+    "16.1",
+    0.526
+   ],
+   [
+    "1.22",
+    0.526
+   ]
+  ],
+  "supported": false,
+  "answer": "The provided verses do not contain any information about moderation in food and sleep.",
+  "cited_verses": [],
+  "gate": "llm",
+  "retrieval_s": 0.342,
+  "generation_s": 0.52,
+  "audio_len_s": 5.3,
+  "speech_s": 10.58,
+  "audio": "sample_07.wav",
+  "n_quotes": 0,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "गीता के अनुसार सच्चा योगी कौन है?",
+  "lang": "hi",
+  "retrieved": [
+   [
+    "6.32",
+    0.59
+   ],
+   [
+    "6.45",
+    0.584
+   ],
+   [
+    "6.2",
+    0.559
+   ],
+   [
+    "5.24",
+    0.558
+   ],
+   [
+    "6.46",
+    0.555
+   ]
+  ],
+  "supported": true,
+  "answer": "गीता के अनुसार जो योगी अपनी आत्मा की समानता से सब जगह समभाव देखता है, चाहे सुख हो या दुःख, वह श्रेष्ठ योगी माना गया है। जैसा कि <sa>आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन। सुखं वा यदि वा दुःखं सः योगी परमो मतः ॥</sa> (BG 6.32) में कहा गया है। इसके अतिरिक्त, जो भीतर से सुखी और आनंदित है तथा भीतर से ही प्रकाशित है, वह योगी ब्रह्म को प्राप्त करता है (BG 5.24)।",
+  "cited_verses": [
+   "6.32",
+   "5.24"
+  ],
+  "gate": "llm",
+  "retrieval_s": 0.313,
+  "generation_s": 6.6,
+  "audio_len_s": 37.3,
+  "speech_s": 74.2,
+  "audio": "sample_08.wav",
+  "n_quotes": 1,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "मृत्यु के बाद आत्मा का क्या होता है?",
+  "lang": "hi",
+  "retrieved": [
+   [
+    "15.8",
+    0.561
+   ],
+   [
+    "18.12",
+    0.541
+   ],
+   [
+    "4.9",
+    0.533
+   ],
+   [
+    "8.5",
+    0.53
+   ],
+   [
+    "14.20",
+    0.517
+   ]
+  ],
+  "supported": true,
+  "answer": "जब ईश्वर के रूप में जीवात्मा शरीर प्राप्त करता है और उसे छोड़ता है, तब वह मन और इन्द्रियों को वैसे ही साथ ले जाता है जैसे वायु फूलों आदि स्थानों से सुगंध को ले जाती है। शरीर छोड़ने के समय जो मनुष्य केवल भगवान का स्मरण करता हुआ जाता है, वह भगवान के भाव को प्राप्त होता है। <sa>शरीरं यदवाप्नोति यच्चाप्युत्क्रामतीश्वरः। गृहीत्वैतानि संयाति वायुर्गन्धानिवाशयात् ॥</sa> (BG 15.8, BG 8.5)",
+  "cited_verses": [
+   "15.8",
+   "8.5"
+  ],
+  "gate": "llm",
+  "retrieval_s": 0.395,
+  "generation_s": 26.35,
+  "audio_len_s": 35.6,
+  "speech_s": 71.83,
+  "audio": "sample_09.wav",
+  "n_quotes": 1,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "मन को शांत कैसे रखें?",
+  "lang": "hi",
+  "retrieved": [
+   [
+    "6.26",
+    0.646
+   ],
+   [
+    "6.15",
+    0.643
+   ],
+   [
+    "17.16",
+    0.643
+   ],
+   [
+    "6.25",
+    0.627
+   ],
+   [
+    "10.4",
+    0.602
+   ]
+  ],
+  "supported": true,
+  "answer": "चंचल और अस्थिर मन जहाँ-जहाँ भी भटके, उसे वहाँ-वहाँ से हटाकर अपने वश में करना चाहिए (<sa>यतो यतो निश्चरति मनश्चञ्चलमस्थिरम्। ततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥</sa>) (BG 6.26)। इसके अतिरिक्त, धृति से युक्त बुद्धि द्वारा धीरे-धीरे उपराम होना चाहिए और मन को आत्मा में स्थित करके अन्य कुछ भी चिंतन नहीं करना चाहिए (<sa>शनैः शनैरुपरमेद् बुद्ध्या धृतिगृहीतया। आत्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तयेत् ॥</sa>) (BG 6.25)। इस प्रकार मन को नियंत्रित रखने वाला योगी परमात्मा में स्थित परम शांति और निर्वाण को प्राप्त होता है (<sa>युञ्जन्नेवं सदाऽऽत्मानं योगी नियतमानसः। शान्तिं निर्वाणपरमां मत्संस्थामधिगच्छति ॥</sa>) (BG 6.15)।",
+  "cited_verses": [
+   "6.26",
+   "6.25",
+   "6.15"
+  ],
+  "gate": "llm",
+  "retrieval_s": 0.392,
+  "generation_s": 69.5,
+  "audio_len_s": 61.5,
+  "speech_s": 123.1,
+  "audio": "sample_10.wav",
+  "n_quotes": 3,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "Who wrote the Ramayana?",
+  "lang": "en",
+  "retrieved": [
+   [
+    "15.20",
+    0.475
+   ],
+   [
+    "14.8",
+    0.474
+   ],
+   [
+    "18.74",
+    0.471
+   ],
+   [
+    "10.31",
+    0.465
+   ],
+   [
+    "10.37",
+    0.458
+   ]
+  ],
+  "supported": false,
+  "answer": "The provided verses do not contain information about who wrote the Ramayana.",
+  "cited_verses": [],
+  "gate": "llm",
+  "retrieval_s": 0.719,
+  "generation_s": 6.05,
+  "audio_len_s": 5.0,
+  "speech_s": 11.34,
+  "audio": "sample_11.wav",
+  "n_quotes": 0,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ },
+ {
+  "question": "क्या गीता में क्रिकेट का उल्लेख है?",
+  "lang": "hi",
+  "retrieved": [
+   [
+    "18.78",
+    0.485
+   ],
+   [
+    "17.1",
+    0.449
+   ],
+   [
+    "9.18",
+    0.442
+   ],
+   [
+    "4.42",
+    0.442
+   ],
+   [
+    "2.32",
+    0.439
+   ]
+  ],
+  "supported": false,
+  "answer": "प्रदान किए गए श्लोकों में क्रिकेट का कोई उल्लेख नहीं है।",
+  "cited_verses": [],
+  "gate": "llm",
+  "retrieval_s": 0.364,
+  "generation_s": 4.48,
+  "audio_len_s": 4.4,
+  "speech_s": 9.88,
+  "audio": "sample_12.wav",
+  "n_quotes": 0,
+  "quotes_verbatim": true,
+  "bad_quotes": [],
+  "tts_engine": "parler"
+ }
+]

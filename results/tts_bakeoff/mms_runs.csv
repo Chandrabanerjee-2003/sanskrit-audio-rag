@@ -1,0 +1,11 @@
+engine,device,id,lang,chunks,audio_sec,synth_sec,rtf,error
+mms,cpu,2,en,3,23.4,32.8,1.4,
+mms,cpu,26,hi,7,41.7,47.0,1.13,
+mms,cpu,1,en,9,44.3,48.0,1.09,
+mms,cpu,6,en,7,45.2,51.1,1.13,
+mms,cpu,14,en,3,21.9,28.2,1.29,
+mms,cpu,27,hi,4,28.1,30.8,1.1,
+mms,cpu,30,hi,6,32.7,38.8,1.19,
+mms,cpu,31,hi,3,20.2,23.8,1.18,
+mms,cpu,34,en,1,4.5,5.4,1.21,
+mms,cpu,40,hi,1,9.2,11.8,1.28,

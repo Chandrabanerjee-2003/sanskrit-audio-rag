@@ -1,0 +1,4 @@
+,retrieval_s,generation_s,speech_s,audio_len_s,device,tts_engine
+mean,0.47,14.31,72.85,36.22,cuda,parler
+median,0.39,5.26,78.03,38.4,cuda,parler
+max,1.03,69.5,123.1,61.5,cuda,parler
