@@ -1,9 +1,1 @@
-# personal notes (not part of the submission)
-INTERVIEW_STORY.md
 
-# local environment / caches
-.venv/
-__pycache__/
-.ipynb_checkpoints/
-.env
-_backup_2026-12-16/
